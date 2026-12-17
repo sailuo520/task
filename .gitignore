@@ -1,0 +1,24 @@
+# 编译输出
+build/
+target/
+
+# 官方库、SDK包
+Drivers/
+StdPeriph_Driver/
+stm32cube7/
+*.zip
+probe-rs/
+
+# 中间文件、固件
+*.elf
+*.bin
+*.hex
+*.o
+*.d
+
+# IDE 本地配置
+.vscode/
+.idea/
+
+# 无关数据
+cmsis-svd-data/

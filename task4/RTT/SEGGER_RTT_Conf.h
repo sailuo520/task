@@ -1,0 +1,6 @@
+#ifndef SEGGER_RTT_CONF_H
+#define SEGGER_RTT_CONF_H
+
+#include "SEGGER_RTT_ConfDefaults.h"
+
+#endif
